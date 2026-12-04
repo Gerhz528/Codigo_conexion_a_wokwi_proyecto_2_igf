@@ -58,7 +58,14 @@ cd tu-repositorio
     python3 -m venv venv
     source venv/bin/activate
     ```
-
+*   Si no se tiene instalado virtualvenv:
+    ```bash
+    sudo apt install virtualenv
+    ```
+*    Luego crear el entorno:
+     ```bash
+     virtualenv -p python3 venv
+     ```
 **3. Instalar las dependencias:**
 ```bash
 pip install -r requirements.txt
